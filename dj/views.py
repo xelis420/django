@@ -15,7 +15,7 @@ def show_3d(smiles, name="molecule"):
     view.setStyle({"stick": {}})
     view.zoomTo()
     html = view._make_html()
-    with open(f"templates/{name}.html", "w", encoding="utf-8") as f:
+    with open(f"static/{name}.html", "w", encoding="utf-8") as f:
         f.write(html)
     print(f"Zapisano: {name}.html")
 
