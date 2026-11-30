@@ -1,5 +1,5 @@
-<div id="3dmolviewer_17960437706555781"  style="position: relative; width: 500px; height: 500px;">
-        <p id="3dmolwarning_17960437706555781" style="background-color:#ffcccc;color:black">3Dmol.js failed to load for some reason.  Please check your browser console for error messages.<br></p>
+<div id="3dmolviewer_17960439199101412"  style="position: relative; width: 500px; height: 500px;">
+        <p id="3dmolwarning_17960439199101412" style="background-color:#ffcccc;color:black">3Dmol.js failed to load for some reason.  Please check your browser console for error messages.<br></p>
         </div>
 <script>
 
@@ -34,26 +34,26 @@ if(typeof $3Dmolpromise === 'undefined') {
   $3Dmolpromise = typeof $3Dmol === 'undefined' ? loadScriptAsync("https://cdn.jsdelivr.net/npm/3dmol@3.0.0/build/3Dmol-min.js") : Promise.resolve();
 }
 
-var viewer_17960437706555781 = null;
-var viewer_ready_17960437706555781 = $3Dmolpromise.then(function() {
+var viewer_17960439199101412 = null;
+var viewer_ready_17960439199101412 = $3Dmolpromise.then(function() {
 
-var warn = document.getElementById("3dmolwarning_17960437706555781");
+var warn = document.getElementById("3dmolwarning_17960439199101412");
 if(warn) {
     warn.parentNode.removeChild(warn);
 }
-viewer_17960437706555781 = $3Dmol.createViewer(document.getElementById("3dmolviewer_17960437706555781"),{backgroundColor:"white"});
-viewer_17960437706555781.zoomTo();
-	viewer_17960437706555781.addModel("\n     RDKit          3D\n\n 12 12  0  0  0  0  0  0  0  0999 V2000\n   -0.0888   -1.3962   -0.0109 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.2534   -0.6211   -0.0219 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.1646    0.7751   -0.0110 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0888    1.3962    0.0109 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.2534    0.6211    0.0219 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.1646   -0.7751    0.0110 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1575   -2.4763   -0.0194 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.2231   -1.1015   -0.0389 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.0656    1.3748   -0.0196 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.1575    2.4763    0.0194 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2231    1.1015    0.0389 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.0656   -1.3748    0.0196 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  2  0\n  3  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  1  2  0\n  1  7  1  0\n  2  8  1  0\n  3  9  1  0\n  4 10  1  0\n  5 11  1  0\n  6 12  1  0\nM  END\n","mol");
-	viewer_17960437706555781.setStyle({"stick": {}});
-	viewer_17960437706555781.zoomTo();
-viewer_17960437706555781.render();
-return viewer_17960437706555781;
+viewer_17960439199101412 = $3Dmol.createViewer(document.getElementById("3dmolviewer_17960439199101412"),{backgroundColor:"white"});
+viewer_17960439199101412.zoomTo();
+	viewer_17960439199101412.addModel("\n     RDKit          3D\n\n  9  8  0  0  0  0  0  0  0  0999 V2000\n   -0.9269    0.0605    0.0087 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.5264   -0.2835   -0.2937 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.3201   -0.0917    0.8454 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.3018   -0.5716    0.8414 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5501   -0.1230   -0.8918 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.0145    1.1303    0.2940 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.8971    0.3406   -1.1383 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.5911   -1.3492   -0.5989 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4585    0.8876    0.9333 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  1  0\n  1  4  1  0\n  1  5  1  0\n  1  6  1  0\n  2  7  1  0\n  2  8  1  0\n  3  9  1  0\nM  END\n","mol");
+	viewer_17960439199101412.setStyle({"stick": {}});
+	viewer_17960439199101412.zoomTo();
+viewer_17960439199101412.render();
+return viewer_17960439199101412;
 });
-viewer_ready_17960437706555781.catch(function(error) {
-    var host = document.getElementById("3dmolviewer_17960437706555781");
+viewer_ready_17960439199101412.catch(function(error) {
+    var host = document.getElementById("3dmolviewer_17960439199101412");
     if (host) {
-        var warning = document.getElementById("3dmolwarning_17960437706555781") || document.createElement('p');
-        warning.id = "3dmolwarning_17960437706555781";
+        var warning = document.getElementById("3dmolwarning_17960439199101412") || document.createElement('p');
+        warning.id = "3dmolwarning_17960439199101412";
         warning.style.cssText = 'position:absolute;top:0;background:#ffcccc;color:black';
         warning.textContent = '3Dmol.js failed to initialize: ' + error.message;
         host.appendChild(warning);
