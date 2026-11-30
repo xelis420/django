@@ -1,10 +1,15 @@
-<!DOCTYPE html>
+{% load static %}
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Show Smiles</title>
 </head>
 <body>
-
+    <form action="" method="post">
+        <label for="smiles">Wpisz smiles</label>
+        <input type="text" name="smiles" id="smiles">
+        <button type="submit">Wyświetl</button>
+    </form> <br><br>
+    <iframe src="{% static '/molecule.html' %}" width="500" height="500"></iframe>
 </body>
 </html>
